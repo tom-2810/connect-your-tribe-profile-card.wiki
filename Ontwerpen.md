@@ -4,6 +4,11 @@ Voor de ontwerpfase heb ik eerst gekeken naar mijn visitekaartje uit sprint 1. W
 
 ![20230208_130539](https://user-images.githubusercontent.com/112861614/218322274-d7d7e878-557f-44d5-bab1-67f26243fd4f.jpg)
 
+Breakdown:
+
+![20230213_132506](https://user-images.githubusercontent.com/112861614/218457298-787d4705-f3e5-4d40-a153-41e0cb7d9c6f.jpg)
+
+
 En in Figma ziet dit ontwerp er zo uit:
 
 ![image](https://user-images.githubusercontent.com/112861614/218322320-b6af99e0-3597-4baf-9628-adc3d01d3b9b.png)
