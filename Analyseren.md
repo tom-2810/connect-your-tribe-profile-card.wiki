@@ -1,10 +1,6 @@
-# 1.
-
 Ik had al node op mijn systeem staan met versie 19.3. 
 Met `npm install` in de terminal van het project, haalde ik express en alle packages binnen. 
 En door `npm start` heb ik de server opgestart, welke op localhost op te roepen is.
-
-# 2.
 
 Voor het tweede onderdeel van dit project ga ik mijn visitekaartje met Node/Express/EJS gebaseerd op een REST API met JSON opnieuw ontwikkelen. Ook ga ik het visitekaartje verbeteren op gebied van code en ontwerp.
 Daarnaast ga ik een project board op GitHub maken, zodat ik gestructureerd issues kan afhandelen.
