@@ -1,1 +1,7 @@
-Welcome to the connect-your-tribe-profile-card wiki!
+# Inhoudsopgave
+
+* [Analyseren](https://github.com/tom-2810/connect-your-tribe-profile-card/wiki/Analyseren)
+* [Ontwerpen](https://github.com/tom-2810/connect-your-tribe-profile-card/wiki/Ontwerpen)
+* [Bouwen](https://github.com/tom-2810/connect-your-tribe-profile-card/wiki/Bouwen)
+* [Integreren](https://github.com/tom-2810/connect-your-tribe-profile-card/wiki/Integreren)
+* [Testen](https://github.com/tom-2810/connect-your-tribe-profile-card/wiki/Testen)
